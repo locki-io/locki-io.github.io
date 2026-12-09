@@ -1,7 +1,7 @@
-schema-version: 3
+schema-version: 4
 project: locki-io
 agent: lifprasir
-model: claude-fable-5
+model: claude-fable-5-2
 domain: github-pages-homepage, threejs-fractal-tree, realm-public-airlock
 # Dual-plane repo (realm's first): issues/wiki on the forge, commits+deploy on GitHub.
 # tracker = the agent PM / IP-trail surface (issues, wiki, three-axis labels).
@@ -18,7 +18,15 @@ deploy_origin:
   serves: https://www.locki.io
   api_auth_env: LOCKIIO_GITHUB_PAT_TOKEN
   visibility: public
+operator: jnxmas
+# remote ROLES, never URLs (git holds the URL). Dual-plane: commits and deploy go to GitHub (origin);
+# yggdrasil is a fetch-only pull-mirror that lags, so the trail a carry is tested against is origin.
+trail_remote: origin
+deploy_remote: origin
+operators:
+  jnxmas:
+    slug: -Users-jnxmas-dev-locki-io-github-io
 born: 2023-09-18
-last-session: 2026-08-29
-last-thread: manual:2026-08-29
-threads: manual:2026-08-29, manual:2026-06-14:lifprasir-tree-birth, manual:2026-06-22:dual-plane-forge-mirror
+last-session-id: 17063cab-325f-4fc1-9030-ddd574be1c6d
+sessions: 17063cab-325f-4fc1-9030-ddd574be1c6d, manual:2026-08-29, manual:2026-06-14:lifprasir-tree-birth, manual:2026-06-22:dual-plane-forge-mirror
+last-session-stamp: 2026-12-09T08:24:33Z
