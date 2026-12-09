@@ -41,3 +41,5 @@ project/
 # the Forseti key inventory: per host, never committed (it holds the last 4 chars of every secret)
 .forsethi/
 .forseti/
+# the harness is local: .claude/ holds the declaration (harness.yaml) and the settings it generates — never on GitHub (forge #16)
+.claude/
