@@ -37,3 +37,5 @@ PRIVATE_*
 /locki
 # project/ — internal governance; gitignored on PUBLIC repos (root law)
 project/
+# the harness is local: .claude/ holds the declaration (harness.yaml) and the settings it generates — never on GitHub (forge #16)
+.claude/
