@@ -58,3 +58,17 @@ body.embed #demo { padding: 8px 10px 10px; }
 .mk-ghost { background: transparent; box-shadow: inset 0 0 0 2px #59618a; width: .65em; height: .65em; margin-left: 1em; }
 .mk-frame { background: transparent; border-radius: 0; box-shadow: inset 0 0 0 2px var(--ink); width: .7em; height: .7em; margin-left: 1em; }
 .mk.first { margin-left: .1em; }
+
+/* demo 5, the finish: the week's readouts and its pulse strip, shown on the last stop only */
+.week-now, .week-tally, .week-bar { display: none; }
+.demo-tree[data-stop="week"] .week-now, .demo-tree[data-stop="week"] .week-tally { display: block; }
+.demo-tree[data-stop="week"] .week-bar { display: flex; }
+.week-now, .week-tally { position: absolute; top: 8px; pointer-events: none; line-height: 1.15; }
+.week-now { left: 10px; } .week-tally { right: 10px; text-align: right; }
+.week-now b, .week-tally b { display: block; font-size: clamp(1.05rem, 2.6vw, 1.6rem); font-weight: 700; font-variant-numeric: tabular-nums; }
+.week-now span, .week-tally span { color: var(--dim); font-size: .8rem; }
+.week-bar { gap: 8px; align-items: stretch; margin-bottom: 6px; }
+.week-play { font: inherit; font-size: .88rem; color: var(--ink); background: transparent; border: 1px solid var(--slate); border-radius: 8px; padding: 4px 12px; min-width: 6.5em; cursor: pointer; }
+.week-strip { position: relative; flex: 1; height: 56px; border: 1px solid #2c2a55; border-radius: 8px; cursor: pointer; overflow: hidden; }
+.week-strip svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.week-play:focus-visible, .week-strip:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
