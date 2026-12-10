@@ -59,7 +59,7 @@ export function mountShown(root, { stop = 'shown', still = false } = {}) {
   const scene = new THREE.Scene();
   const camera = new THREE.OrthographicCamera(-1, 1, 1, -1, -10, 10);
   const disc = new THREE.CircleGeometry(0.5, 16);
-  const square = new THREE.PlaneGeometry(0.78, 0.78);
+  const square = new THREE.PlaneGeometry(0.7, 0.7);
   const ring = new THREE.RingGeometry(0.62, 0.8, 32);
   const mats = {
     slate: new THREE.MeshBasicMaterial({ color: C.slate }),
