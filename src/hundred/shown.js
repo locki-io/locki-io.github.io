@@ -20,18 +20,10 @@ const TEXT = {
     altAsked: 'A grid of a hundred marks, one of them gold: in a hundred calls, the operator was asked about once.',
     altShown: 'The same hundred marks: one gold, and fifteen cyan squares — the times the thread stopped to show its work.',
   },
-  fr: {
-    asked: 'Demandé · 1', shown: 'Montré · 15',
-    capAsked: (f, s, a) => `Sur cent appels, on a demandé à l'opérateur environ une fois (${a.per100.toLocaleString('fr')}).`,
-    capShown: (f, s) => `Dans la même centaine, le fil s'est arrêté une quinzaine de fois pour montrer son travail et rendre la main : ${f.num(s.handbacks)} fois en ${f.num(s.calls)} appels, ${s.per100.toLocaleString('fr')} sur 100.`,
-    legendAsk: 'demandé', legendShow: 'la main rendue, pour montrer', legendRun: 'a continué',
-    altAsked: "Une grille de cent marques, dont une en or : sur cent appels, on a demandé à l'opérateur environ une fois.",
-    altShown: "Les mêmes cent marques : une en or, et quinze carrés cyan — les fois où le fil s'est arrêté pour montrer son travail.",
-  },
 };
 
-export function mountShown(root, { lang = 'en', stop = 'shown', still = false } = {}) {
-  const T = TEXT[lang], f = fmt(lang), s = counts.shown, a = counts.asked;
+export function mountShown(root, { stop = 'shown', still = false } = {}) {
+  const T = TEXT.en, f = fmt(), s = counts.shown, a = counts.asked;
   const reduce = still || matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   root.classList.add('demo', 'demo-shown');

@@ -46,3 +46,10 @@ body.embed #demo { padding: 8px 10px 10px; }
 .demo-caption { margin: 6px 0 0; }
 .demo-note { margin: 2px 0 0; font-size: .8rem; color: var(--dim); }
 .demo-note:empty { display: none; }
+
+/* demo 3: a commit is a pale brick; the day label shows the count of the stop on screen */
+.mk-brick { background: #e8e2d0; border-radius: 1px; width: 1.3em; height: .45em; margin-left: 1em; }
+.demo-lasts .mk-slate { margin-left: .1em; }
+.demo-labels .day span { display: block; }
+.demo-labels[data-stop="work"] .n-lasts, .demo-labels[data-stop="lasts"] .n-work { display: none; }
+.demo-labels[data-stop="lasts"] .n-lasts { color: #e8e2d0; }

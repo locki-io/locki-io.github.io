@@ -64,5 +64,56 @@
     "per100": 15.5,
     "days": null,
     "days_owed": "per-day hand-backs (turn_end by UTC day) are not in the source; the eight-day slider waits for them"
+  },
+  "lasts": {
+    "source": "jnxmas/redthread#412 ic-32095 (commits by UTC day, measured, clones counted once) · calls by day: jnxmas/althing#480 ic-31959, auto plus manual",
+    "span": [
+      "2026-11-30",
+      "2026-12-07"
+    ],
+    "calls": 8537,
+    "commits": 442,
+    "days": [
+      {
+        "day": "2026-11-30",
+        "calls": 2473,
+        "commits": 128
+      },
+      {
+        "day": "2026-12-01",
+        "calls": 1122,
+        "commits": 66
+      },
+      {
+        "day": "2026-12-02",
+        "calls": 781,
+        "commits": 40
+      },
+      {
+        "day": "2026-12-03",
+        "calls": 497,
+        "commits": 25
+      },
+      {
+        "day": "2026-12-04",
+        "calls": 1697,
+        "commits": 95
+      },
+      {
+        "day": "2026-12-05",
+        "calls": 778,
+        "commits": 23
+      },
+      {
+        "day": "2026-12-06",
+        "calls": 409,
+        "commits": 15
+      },
+      {
+        "day": "2026-12-07",
+        "calls": 780,
+        "commits": 50
+      }
+    ]
   }
 }

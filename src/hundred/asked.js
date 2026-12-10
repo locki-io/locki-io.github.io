@@ -29,16 +29,6 @@ const TEXT = {
       a.days.map((d) => `${f.day(d.day)}: ${f.num(d.asked)} in ${f.num(d.calls)}`).join('; ') + '.',
     altHundred: 'A grid of a hundred marks, one of them gold: in a hundred calls, the operator was asked about once.',
   },
-  fr: {
-    hundred: 'Cent appels', week: 'Toute la semaine',
-    capHundred: (f, a) => `Sur cent appels, l'agent s'est arrêté pour demander à l'opérateur environ une fois : ${a.per100.toLocaleString('fr')} sur 100.`,
-    capWeek: (f, a) => `${f.num(a.asked)} demandes en ${f.num(a.calls)} appels, du ${f.day(a.span[0])} au ${f.day(a.span[1])}. Aucune les quatre premiers jours, puis toutes.`,
-    note: "Chaque colonne est un jour. Les comptes sont mesurés ; la place d'une demande dans sa journée est dessinée, pas relevée.",
-    legendAsk: "on a demandé à l'opérateur", legendRun: 'exécuté sans demander',
-    alt: (f, a) => `Une grille de marques. ${f.num(a.calls)} appels d'outils sur huit jours, dont ${f.num(a.asked)} en or : les fois où l'on a demandé à l'opérateur. ` +
-      a.days.map((d) => `${f.day(d.day)} : ${f.num(d.asked)} sur ${f.num(d.calls)}`).join(' ; ') + '.',
-    altHundred: "Une grille de cent marques, dont une en or : sur cent appels, on a demandé à l'opérateur environ une fois.",
-  },
 };
 
 const COLS = 20;   // marks per row inside a day's column
@@ -72,8 +62,8 @@ function layoutWeek(rand, a) {
   return { marks, w: x0 - GAP, h, cols };
 }
 
-export function mountAsked(root, { lang = 'en', stop = 'hundred', still = false } = {}) {
-  const T = TEXT[lang], f = fmt(lang), a = counts.asked;
+export function mountAsked(root, { stop = 'hundred', still = false } = {}) {
+  const T = TEXT.en, f = fmt(), a = counts.asked;
   const reduce = still || matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   root.classList.add('demo', 'demo-asked');
