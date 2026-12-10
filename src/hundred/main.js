@@ -6,13 +6,14 @@ import './hundred.css';
 import { mountAsked } from './asked.js';
 import { mountShown } from './shown.js';
 import { mountLasts } from './lasts.js';
+import { mountDoor } from './door.js';
 
 // The five claims, in the article's order. A demo not yet built has no mount.
 const DEMOS = [
   { id: 'asked', mount: mountAsked, en: '2 · Asked' },
   { id: 'shown', mount: mountShown, en: '3 · Shown' },
   { id: 'lasts', mount: mountLasts, en: '4 · What lasts' },
-  { id: 'door', en: '5 · The door' },
+  { id: 'door', mount: mountDoor, en: '5 · The door' },
   { id: 'tree', en: '6 · The tree' },
 ];
 

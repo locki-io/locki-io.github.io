@@ -53,3 +53,8 @@ body.embed #demo { padding: 8px 10px 10px; }
 .demo-labels .day span { display: block; }
 .demo-labels[data-stop="work"] .n-lasts, .demo-labels[data-stop="lasts"] .n-work { display: none; }
 .demo-labels[data-stop="lasts"] .n-lasts { color: #e8e2d0; }
+
+/* demo 4: hidden is a faint ring, the interpreter a square frame */
+.mk-ghost { background: transparent; box-shadow: inset 0 0 0 2px #59618a; width: .65em; height: .65em; margin-left: 1em; }
+.mk-frame { background: transparent; border-radius: 0; box-shadow: inset 0 0 0 2px var(--ink); width: .7em; height: .7em; margin-left: 1em; }
+.mk.first { margin-left: .1em; }
