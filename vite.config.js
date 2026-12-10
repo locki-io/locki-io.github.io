@@ -9,7 +9,7 @@ export default {
   build: {
     rolldownOptions: {
       // multi-page: the front (Locki Labs), the history (the feast), and the acts on the stage
-      input: { main: 'index.html', histoire: 'histoire.html', seed: 'seed.html', void: 'void.html', logo: 'logo.html', roots: 'roots.html' },
+      input: { main: 'index.html', histoire: 'histoire.html', seed: 'seed.html', void: 'void.html', logo: 'logo.html', roots: 'roots.html', hundred: 'hundred/index.html' },
     },
   },
 };
