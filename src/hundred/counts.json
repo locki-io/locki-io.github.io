@@ -1,0 +1,68 @@
+{
+  "about": "Public counts for the demos of « One Question per Hundred » (lockilabs/locki-io#17). Counts only: no names, no commands, no commit messages.",
+  "seed": 20261210,
+  "asked": {
+    "source": "jnxmas/althing#480 ic-31959 (Muninn, graded measured)",
+    "span": [
+      "2026-11-30",
+      "2026-12-07"
+    ],
+    "calls": 8205,
+    "asked": 81,
+    "per100": 0.99,
+    "days": [
+      {
+        "day": "2026-11-30",
+        "calls": 2464,
+        "asked": 0
+      },
+      {
+        "day": "2026-12-01",
+        "calls": 914,
+        "asked": 0
+      },
+      {
+        "day": "2026-12-02",
+        "calls": 711,
+        "asked": 0
+      },
+      {
+        "day": "2026-12-03",
+        "calls": 497,
+        "asked": 0
+      },
+      {
+        "day": "2026-12-04",
+        "calls": 1652,
+        "asked": 37
+      },
+      {
+        "day": "2026-12-05",
+        "calls": 778,
+        "asked": 19
+      },
+      {
+        "day": "2026-12-06",
+        "calls": 409,
+        "asked": 11
+      },
+      {
+        "day": "2026-12-07",
+        "calls": 780,
+        "asked": 14
+      }
+    ]
+  },
+  "shown": {
+    "source": "jnxmas/redthread#412 ic-32079 (Muninn, measured)",
+    "span": [
+      "2026-11-30",
+      "2026-12-07"
+    ],
+    "calls": 8383,
+    "handbacks": 1302,
+    "per100": 15.5,
+    "days": null,
+    "days_owed": "per-day hand-backs (turn_end by UTC day) are not in the source; the eight-day slider waits for them"
+  }
+}

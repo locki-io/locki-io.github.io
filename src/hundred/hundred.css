@@ -1,0 +1,48 @@
+/* hundred.css — the demos' page. System fonts only: no request leaves the docs origin. */
+:root {
+  --night: #120f2b;
+  --ink: #e8e6f0;
+  --dim: #a29fb8;
+  --slate: #5d6680;
+  --gold: #d9a441;
+  --cyan: #5fd3e6;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--night); color: var(--ink);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+body { display: flex; flex-direction: column; }
+
+.page-head { padding: 16px 20px 0; }
+.page-head h1 { margin: 0 0 8px; font-size: 1.2rem; font-weight: 600; }
+#demos { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: .9rem; }
+#demos a { color: var(--ink); }
+#demos a[aria-current] { font-weight: 600; text-decoration-thickness: 2px; }
+#demos .todo { color: var(--dim); }
+
+#demo { flex: 1; display: flex; flex-direction: column; min-height: 0; padding: 12px 20px 16px; }
+body.embed .page-head { display: none; }
+body.embed #demo { padding: 8px 10px 10px; }
+
+.demo-controls { display: flex; gap: 6px; flex-wrap: wrap; }
+.demo-controls button { font: inherit; font-size: .88rem; color: var(--ink); background: transparent;
+  border: 1px solid var(--slate); border-radius: 999px; padding: 4px 12px; cursor: pointer; }
+.demo-controls button[aria-pressed="true"] { background: var(--ink); color: var(--night); border-color: var(--ink); }
+.demo-controls button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+.demo-figure { position: relative; flex: 1; min-height: 220px; margin: 10px 0 6px; }
+.demo-figure canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.demo-labels { position: absolute; inset: 0; pointer-events: none; }
+.demo-labels .day { position: absolute; transform: translate(-50%, 0); text-align: center;
+  font-size: .72rem; line-height: 1.25; white-space: nowrap; color: var(--dim); }
+.demo-labels .day b { display: block; color: var(--ink); font-weight: 500; }
+
+.mk { display: inline-block; width: .7em; height: .7em; border-radius: 50%; vertical-align: -.05em; margin: 0 .3em 0 .1em; }
+.mk-gold { background: var(--gold); box-shadow: 0 0 0 2px var(--night), 0 0 0 3.5px var(--gold); width: .55em; height: .55em; margin: 0 .45em 0 .25em; }
+.mk-cyan { background: var(--cyan); border-radius: 1px; width: .6em; height: .6em; margin-left: 1em; }
+.mk-slate { background: var(--slate); width: .45em; height: .45em; margin-left: 1em; }
+
+.demo-legend { margin: 0; font-size: .8rem; color: var(--dim); }
+.demo-caption { margin: 6px 0 0; }
+.demo-note { margin: 2px 0 0; font-size: .8rem; color: var(--dim); }
+.demo-note:empty { display: none; }
