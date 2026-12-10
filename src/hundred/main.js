@@ -29,4 +29,13 @@ nav.innerHTML = DEMOS.map((d) => d.mount
   ? `<a href="?demo=${d.id}" ${d === want ? 'aria-current="page"' : ''}>${d.en}</a>`
   : `<span class="todo">${d.en}</span>`).join('');
 
-want.mount(document.getElementById('demo'), { stop: q.get('stop') || undefined, still: q.has('still') });
+// In the article each demo sits in a frame beside its paragraph: it starts when the reader reaches it,
+// not when the page loads (the tree's two-minute week would be over before anyone scrolled to it).
+const host = document.getElementById('demo');
+const start = () => want.mount(host, { stop: q.get('stop') || undefined, still: q.has('still') });
+if (embed && !q.has('still') && 'IntersectionObserver' in window) {
+  const io = new IntersectionObserver((entries) => {
+    if (entries.some((e) => e.isIntersecting)) { io.disconnect(); start(); }
+  }, { threshold: 0.35 });
+  io.observe(host);
+} else start();
